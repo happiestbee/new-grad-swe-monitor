@@ -2,8 +2,8 @@ name: New Grad SWE Job Monitor
 
 on:
   schedule:
-    - cron: "*/30 * * * *" # Every 30 minutes
-  workflow_dispatch: # Allows manual trigger for initial seeding
+    - cron: "17,47 * * * *" # Off-peak: runs at :17 and :47 past every hour
+  workflow_dispatch: # Allows manual trigger
 
 permissions:
   contents: write
